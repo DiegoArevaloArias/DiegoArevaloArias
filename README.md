@@ -21,7 +21,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [Carcassonne AI agent](https://github.com/jsruedase/Carcassonne) | Game model plus Minimax / Expectimax agents for competitive play (team project) | Python |
-| [MDPs and Reinforcement Learning](https://github.com/DiegoArevaloArias/MDP-and-RL-Examples) | MDPs and RL applied to a traffic intersection and a second control problem | Python |
+| [MDPs and Reinforcement Learning](https://github.com/DiegoArevaloArias/MDP-and-RL-Examples) | MDPs and RL applied to traffic-light control and factory machine maintenance | Python |
 | [Intro to Cryptography](https://github.com/DiegoArevaloArias/ProyectoIntroCripto) | RSA, hash functions, a password vault and more | Python · Jupyter |
 
 ## 📱 Mobile apps (team projects)
